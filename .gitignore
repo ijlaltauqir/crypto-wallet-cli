@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+# Wallets and signed messages you make. A wallet file must never be uploaded.
+*.json
